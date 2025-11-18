@@ -12,7 +12,7 @@ public class LinkedListContainerTest {
     @Test
     public void testEmptyListOnCreation() {
         LinkedListContainer list = new LinkedListContainer();
-        assertTrue(list.isEmpty(), "Новый список должен быть пустым");
+        assertTrue(list.isEmpty(), "Новый список должен быть пустым ");
     }
     
     @Test

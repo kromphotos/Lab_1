@@ -87,7 +87,7 @@ public class LinkedListContainer {
     }
     
     /**
-     * Добавляет элемент в начало списка.
+     * Добавляет элемент в начало списка
      * 
      * @param elem элемент для добавления в начало списка
      * @throws IllegalStateException если список пустой
